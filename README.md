@@ -109,7 +109,7 @@ I believe quality education should be free. These courses have helped thousands 
 ### 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [50 .NET 10 Tips You Can Apply to Your Project Today](https://codewithmukesh.com/blog/dotnet-10-tips/)
+- [50 .NET Tips You Can Apply to Your Project Today](https://codewithmukesh.com/blog/dotnet-tips/)
 - [How to Implement HTTP Resilience Without Polly in .NET 10](https://codewithmukesh.com/blog/http-resilience-without-polly-dotnet/)
 - [HttpClient in .NET 10 - IHttpClientFactory and Resilience](https://codewithmukesh.com/blog/httpclient-ihttpclientfactory-resilience-dotnet/)
 - [Vertical Slice vs Clean Architecture in .NET 10 - What I Use](https://codewithmukesh.com/blog/clean-architecture-vs-vertical-slice-architecture/)
